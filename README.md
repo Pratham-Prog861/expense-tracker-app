@@ -1,50 +1,57 @@
-# Welcome to your Expo app 👋
+# 💰 Expense Tracker
 
-This is an [Expo](https://expo.dev) project created with [`create-expo-app`](https://www.npmjs.com/package/create-expo-app).
+A premium, feature-rich Expense Tracker built with **React Native (Expo)**. Track your spending, set budgets, and visualize your finances with ease.
 
-## Get started
+## ✨ Features
 
-1. Install dependencies
+- **📊 Visual Analytics**: Integrated Pie Charts providing a detailed breakdown of your expenses by category.
+- **🎯 Budget Management**: Set monthly budget limits per category with visual progress bars and overspending alerts (turns red when limit exceeded).
+- **📅 Smart Filtering**: Quickly filter your transactions by **Week**, **Month**, or view your entire history.
+- **📝 Detailed Transactions**: Support for optional notes/descriptions for every expense.
+- **✏️ Easy Management**: Long-press any transaction to edit details. Simple swipe-to-delete logic.
+- **💎 Premium UI**: Modern, glassmorphism-inspired design with smooth animations and a curated color palette.
+- **🔒 Persistent Storage**: All data is saved locally on your device using `AsyncStorage`.
+- **🛡️ Type Safe**: Built with TypeScript for a robust and maintainable codebase.
+
+## 🚀 Getting Started
+
+### Prerequisites
+
+- Node.js
+- npm or yarn
+- Expo Go (on your mobile device) or an Emulator
+
+### Installation
+
+1. Clone the repository
+2. Install dependencies:
 
    ```bash
    npm install
    ```
 
-2. Start the app
+3. Start the project:
 
    ```bash
    npx expo start
    ```
 
-In the output, you'll find options to open the app in a
+## 🛠️ Tech Stack
 
-- [development build](https://docs.expo.dev/develop/development-builds/introduction/)
-- [Android emulator](https://docs.expo.dev/workflow/android-studio-emulator/)
-- [iOS simulator](https://docs.expo.dev/workflow/ios-simulator/)
-- [Expo Go](https://expo.dev/go), a limited sandbox for trying out app development with Expo
+- **Framework**: [Expo](https://expo.dev/) (React Native)
+- **Navigation**: [Expo Router](https://docs.expo.dev/router/introduction/) (File-based routing)
+- **Charts**: [React Native Chart Kit](https://github.com/indiespirit/react-native-chart-kit)
+- **Storage**: [Async Storage](https://react-native-async-storage.github.io/async-storage/)
+- **Icons**: [@expo/vector-icons](https://docs.expo.dev/guides/icons/)
+- **Styling**: Native StyleSheet with Premium Design Patterns
 
-You can start developing by editing the files inside the **app** directory. This project uses [file-based routing](https://docs.expo.dev/router/introduction).
+## 📂 Project Structure
 
-## Get a fresh project
+- `/app`: Application routes and main entry point.
+- `/components`: Reusable UI components (Modals, Icons, List Items).
+- `/utils`: Utility functions (Storage logic, Category definitions).
+- `/types`: TypeScript type definitions.
 
-When you're ready, run:
+---
 
-```bash
-npm run reset-project
-```
-
-This command will move the starter code to the **app-example** directory and create a blank **app** directory where you can start developing.
-
-## Learn more
-
-To learn more about developing your project with Expo, look at the following resources:
-
-- [Expo documentation](https://docs.expo.dev/): Learn fundamentals, or go into advanced topics with our [guides](https://docs.expo.dev/guides).
-- [Learn Expo tutorial](https://docs.expo.dev/tutorial/introduction/): Follow a step-by-step tutorial where you'll create a project that runs on Android, iOS, and the web.
-
-## Join the community
-
-Join our community of developers creating universal apps.
-
-- [Expo on GitHub](https://github.com/expo/expo): View our open source platform and contribute.
-- [Discord community](https://chat.expo.dev): Chat with Expo users and ask questions.
+Built with ❤️ by Pratham
